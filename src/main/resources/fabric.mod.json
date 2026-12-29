@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "deeptrace",
+  "version": "${version}",
+  "name": "DeepTrace Client",
+  "description": "Client mod: truy vết, tìm căn cứ, camera tự do, đánh dấu người chơi, vật tổ tự động.",
+  "authors": ["${author}"],
+  "license": "MIT",
+  "contact": {
+    "homepage": "${repo_url}",
+    "sources": "${repo_url}",
+    "issues": "${repo_url}/issues"
+  },
+  "icon": "assets/deeptrace/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.deeptrace.client.DeepTraceClient"]
+  },
+  "mixins": ["deeptrace.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
